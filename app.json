@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Expo Pipeline Test",
+    "slug": "expotest",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.web2apk.expotest"
+    },
+    "extra": {
+      "siteUrl": "https://example.org/",
+      "watermarkFree": true
+    }
+  }
+}
